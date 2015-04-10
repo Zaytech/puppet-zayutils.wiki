@@ -1,6 +1,6 @@
-Welcome to the puppet-zayutils wiki!
+# Welcome to the puppet-zayutils wiki!
 
-Este projeto tem como objetivo desenvolver um module puppet para atender as funcionalidades Zaytech.
-Este projeto ainda se encontra em fase inicial e qualquer utilização do mesmo é liberada e contribuição também são SUPER bem vindas !
+* Este projeto tem como objetivo desenvolver um module puppet para atender as funcionalidades Zaytech.
+* Este projeto ainda se encontra em fase inicial e qualquer utilização do mesmo é liberada e contribuição também são SUPER bem vindas !
 
 Leandro Augusto
